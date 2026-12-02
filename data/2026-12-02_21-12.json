@@ -1,0 +1,52 @@
+[
+  {
+    "timestamp": "2026-12-02_21-12",
+    "source": "alphaXiv",
+    "title": "A Multimodal Large Language Model for Materials Science",
+    "url": "https://www.alphaxiv.org/abs/2612.matterchat-materials-science-multimodal-llm",
+    "summary": "A Multimodal Large Language Model for Materials",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "timestamp": "2026-12-02_21-12",
+    "source": "Bioengineer.org",
+    "title": "Systematic review finds machine learning audit models lack real-world validation",
+    "url": "https://bioengineer.org/systematic-review-finds-machine-learning-audit-models-lack-real-world-validation/",
+    "summary": "Systematic review finds machine learning audit models lack real-world",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "timestamp": "2026-12-02_21-12",
+    "source": "shattered.io",
+    "title": "NEC AI Cuts a 7-Hour Disaster Check to Under 1 Hour",
+    "url": "https://shattered.io/nec-vlm-disaster-ai-7-hours-under-1-hour-fiscal-2027-dec-2/",
+    "summary": "EC AI Cuts a 7-Hour Disaster Check to Under 1 Hour",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "timestamp": "2026-12-02_21-12",
+    "source": "Issuewire.com",
+    "title": "Nxt AI Conference Series Expands to Silicon Valley for Its 3rd Edition, November 1–3, 2027",
+    "url": "https://www.issuewire.com/nxt-ai-conference-series-expands-to-silicon-valley-for-its-3rd-edition-november-13-2027-1883465471437808",
+    "summary": "Nxt AI Conference Series Expands to Silicon Valley for Its 3rd Edition, November 1–3, 20",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "timestamp": "2026-12-02_21-12",
+    "source": "Apple Machine Learning Research",
+    "title": "REFACTOR-VLA: Unsupervised Library Learning of Typed Motor Programs",
+    "url": "https://machinelearning.apple.com/research/refactor-vla-motor-programs",
+    "summary": "VLA: Unsupervised Library Learning of Typed Motor Programs . VLA",
+    "tags": [
+      "tools"
+    ]
+  }
+]
