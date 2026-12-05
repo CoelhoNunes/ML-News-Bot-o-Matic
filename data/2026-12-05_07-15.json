@@ -1,0 +1,52 @@
+[
+  {
+    "timestamp": "2026-12-05_07-15",
+    "source": "IT Pro",
+    "title": "The hidden cost of data poisoning in machine learning",
+    "url": "https://www.itpro.com/artificial-intelligence/mlops/the-hidden-cost-of-data-poisoning-in-machine-learning",
+    "summary": "The hidden cost of data poisoning in machine",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "timestamp": "2026-12-05_07-15",
+    "source": "Cloudflare Blog",
+    "title": "Introducing Clef: Our open-source decision models, and new RL fine-tuning platform",
+    "url": "https://blog.cloudflare.com/clef-decision-models/",
+    "summary": "Introducing Clef: Our open-source decision models, and new fine-tuning platform",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "timestamp": "2026-12-05_07-15",
+    "source": "Rockefeller Institute of Government",
+    "title": "Science Notes: Generative AI and Its Impacts",
+    "url": "https://rockinst.org/blog/science-notes-generative-ai-and-its-impacts/",
+    "summary": "Science Notes: Generative AI and Its Imp",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "timestamp": "2026-12-05_07-15",
+    "source": "Nature",
+    "title": "Genome modelling and design across all domains of life with Evo 2",
+    "url": "https://www.nature.com/articles/s41586-026-10176-5",
+    "summary": "Evo 2 lets you control genome modelling and design across all domains",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "timestamp": "2026-12-05_07-15",
+    "source": "Apple Machine Learning Research",
+    "title": "Learning to Reason for Hallucination Span Detection",
+    "url": "https://machinelearning.apple.com/research/hallucination-span-detection",
+    "summary": "Learning to Reason for Hallucination Span",
+    "tags": [
+      "other"
+    ]
+  }
+]
