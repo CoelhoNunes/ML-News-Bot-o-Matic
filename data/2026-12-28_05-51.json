@@ -1,0 +1,44 @@
+[
+  {
+    "timestamp": "2026-12-28_05-51",
+    "source": "IDN-InDepthNews",
+    "title": "How AI Affects Chip Supply Chains",
+    "url": "https://indepthnews.net/how-ai-affects-chip-supply-chains/",
+    "summary": "How AI affects chip supply chains",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "timestamp": "2026-12-28_05-51",
+    "source": "The Hindu",
+    "title": "Multimodal AI is emerging as an important technology, says expert",
+    "url": "https://www.thehindu.com/news/national/karnataka/multimodal-ai-is-emerging-as-an-important-technology-says-expert/article71861844.ece",
+    "summary": "Multimodal AI is emerging as an important technology, says",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "timestamp": "2026-12-28_05-51",
+    "source": "Nasscom",
+    "title": "Understanding GPU Memory Bandwidth in Large-Scale AI Workloads",
+    "url": "https://community.nasscom.in/communities/it-services/understanding-gpu-memory-bandwidth-large-scale-ai-workloads",
+    "summary": "Understanding GPU Memory Bandwidth in large-scale AI work",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "timestamp": "2026-12-28_05-51",
+    "source": "Hugging Face",
+    "title": "Qwen/Qwen4-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "summary": "🔥 Pipeline: image-text-to-text\n⬇️ Downloads: 567520\n🕒 Last updated: Unknown",
+    "tags": [
+      "huggingface",
+      "model",
+      "image-text-to-text"
+    ]
+  }
+]
