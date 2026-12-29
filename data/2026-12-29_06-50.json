@@ -1,0 +1,32 @@
+[
+  {
+    "timestamp": "2026-12-29_06-50",
+    "source": "WIRED",
+    "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+    "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+    "summary": "Only AI can understand ‘Neuralese’ That’s a problem for humans",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "timestamp": "2026-12-29_06-50",
+    "source": "Frontiers",
+    "title": "Automated chest X-ray disease screening using large language models and deep convolutional neural networks on the MIMIC-CXR dataset",
+    "url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1883337/full",
+    "summary": "Automated chest X-ray disease screening using large language models and deep convolutional neural networks on the MIMIC-CXR",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "timestamp": "2026-12-29_06-50",
+    "source": "Nature",
+    "title": "A dataset of neural network architectures generated via large language models",
+    "url": "https://www.nature.com/articles/s41597-026-07893-x",
+    "summary": "A dataset of neural network architectures generated via large language",
+    "tags": [
+      "other"
+    ]
+  }
+]
